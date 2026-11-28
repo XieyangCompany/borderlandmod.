@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "farlandsspawn",
+  "version": "${version}",
+  "name": "Farlands Spawn",
+  "description": "Generates Far Lands starting from 1000 blocks out from spawn, extending indefinitely.",
+  "authors": ["YourName"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.farlandsspawn.FarlandsSpawnMod"]
+  },
+  "mixins": ["farlandsspawn.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

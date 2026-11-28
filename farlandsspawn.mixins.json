@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.example.farlandsspawn.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ChunkNoiseSamplerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
