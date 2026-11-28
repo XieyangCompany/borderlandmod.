@@ -1,2 +1,8 @@
-# borderlandmod.
-This is just a source code module. As you can see, this is just the source code, not the mod itself.But I will release the module later. If you are interested, you can also help me get it done. Or change the settings inside. 
+# Farlands Spawn (Fabric 1.20.1)
+
+让主世界的边境之地从距离出生点（默认原点 0,0）**约 1000 格**处开始生成，并一直延续到世界边界。
+
+## 构建
+
+1. 安装 JDK 17。
+2. 在项目根目录执行：
